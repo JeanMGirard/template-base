@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "timonwong.shellcheck",
+    "editorconfig.editorconfig",
+    "gitlab.gitlab-workflow"
+  ],
+  "unwantedRecommendations": []
+}
